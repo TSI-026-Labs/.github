@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Curso-TSI-C1E2C6?style=for-the-badge&labelColor=F0BABB" alt="Curso: TSI" />
-  <img src="https://img.shields.io/badge/Campus-Araraquara-C1E2C6?style=for-the-badge&labelColor=F0BABB" alt="Campus: Araraquara" />
-  <img src="https://img.shields.io/badge/Turma-2026-C1E2C6?style=for-the-badge&labelColor=F0BABB" alt="Turma: 2026" />
+  <img src="https://img.shields.io/badge/Curso-TSI-16A34A?style=for-the-badge&labelColor=0F172A" alt="Curso: TSI" />
+  <img src="https://img.shields.io/badge/Campus-Araraquara-16A34A?style=for-the-badge&labelColor=0F172A" alt="Campus: Araraquara" />
+  <img src="https://img.shields.io/badge/Turma-2026-16A34A?style=for-the-badge&labelColor=0F172A" alt="Turma: 2026" />
 </p>
 
 <p align="center">
@@ -56,5 +56,5 @@ A organização começou com três colegas de turma e está aberta a quem quiser
 <p align="center"><img src="assets/barra.svg" alt="" /></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,html,css,js,bootstrap,git,github&theme=light" alt="C, Java, HTML, CSS, JavaScript, Bootstrap, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=c,java,html,css,js,bootstrap,git,github&theme=dark" alt="C, Java, HTML, CSS, JavaScript, Bootstrap, Git e GitHub" />
 </p>
