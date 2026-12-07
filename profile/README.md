@@ -44,13 +44,28 @@ A organização começou com três colegas de turma e está aberta a quem quiser
   </tr>
 </table>
 
+<h3 align="center">Trabalhos</h3>
+<p align="center"><img src="assets/barra.svg" alt="" /></p>
+
+| Trabalho | Disciplina | Semestre | O que é |
+|---|---|---|---|
+| [Projeto Final INOO](https://github.com/TSI-026-Labs/Projeto_Final_INOO) | INOO | 2º | LogiTech: simulador logístico em Java que calcula frete, tempo e emissão de CO₂ de cada encomenda |
+| [Projeto Final ESDD](https://github.com/TSI-026-Labs/Projeto_Final_ESDD) | ESDD | 2º | Benchmark de estruturas de dados em C, com interface web que anima as ordenações |
+| [Controle de Estoque](https://github.com/TSI-026-Labs/Projeto-Estoque-IPCO) | IPCO | 1º | Sistema de estoque em C, com produtos, clientes, vendas e dados salvos em arquivo |
+| [Fan Page](https://github.com/TSI-026-Labs/Projeto-FanPage-IDPW) | IDPW | 1º | Fan page do Michael Jackson em HTML5 e CSS3, responsiva |
+| [Signos](https://github.com/TSI-026-Labs/Signos) | IPCO | 1º | Programa em C que mostra o signo e as características a partir da data de nascimento |
+
+<p align="center">
+  <a href="https://github.com/orgs/TSI-026-Labs/projects/1"><img src="https://img.shields.io/badge/Kanban-Projetos_TSI_026_Labs-16A34A?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" alt="Kanban: Projetos TSI 026 Labs" /></a>
+</p>
+
 <h3 align="center">Como trabalhamos</h3>
 <p align="center"><img src="assets/barra.svg" alt="" /></p>
 
 - `main` é a versão entregue e publicada
 - `develop` recebe o trabalho de todos e é onde testamos
 - Cada tarefa tem a sua branch, `feature/`, `bugfix/` ou `hotfix/`, que entra por pull request (gitflow)
-- As tarefas de cada trabalho ficam num quadro Kanban, com dono e prazo
+- O andamento de cada trabalho fica no [quadro Kanban da organização](https://github.com/orgs/TSI-026-Labs/projects/1), com disciplina, semestre e integrantes
 
 <h3 align="center">Tecnologias dos trabalhos</h3>
 <p align="center"><img src="assets/barra.svg" alt="" /></p>
