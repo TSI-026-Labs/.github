@@ -48,8 +48,8 @@ A organização começou com três colegas de turma e está aberta a quem quiser
 <p align="center"><img src="assets/barra.svg" alt="" /></p>
 
 - `main` é a versão entregue e publicada
-- `dev` recebe o trabalho de todos e é onde testamos
-- `trabalho/<usuario>` é a branch de cada um, que entra na `dev` por pull request
+- `develop` recebe o trabalho de todos e é onde testamos
+- Cada tarefa tem a sua branch, `feature/`, `bugfix/` ou `hotfix/`, que entra por pull request (gitflow)
 - As tarefas de cada trabalho ficam num quadro Kanban, com dono e prazo
 
 <h3 align="center">Tecnologias dos trabalhos</h3>
