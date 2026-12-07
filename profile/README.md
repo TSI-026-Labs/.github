@@ -21,7 +21,7 @@ A organização começou com três colegas de turma e está aberta a quem quiser
 
 > Organização de estudantes, sem vínculo oficial com o IFSP.
 
-<h3 align="center">Quem está aqui</h3>
+<h3 align="center">Fundadores</h3>
 <p align="center"><img src="assets/barra.svg" alt="" /></p>
 
 <table align="center">
